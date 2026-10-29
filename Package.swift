@@ -20,14 +20,14 @@ let package = Package(
         // SSP AdMixerMediation SDK
         .package(
             url: "https://github.com/Nasmedia-Tech/iOS-SSP-Mediation-SPM.git",
-            from: "2.5.0"
+            from: "2.6.0"
         )
     ],
     targets: [
         .binaryTarget(
             name: "AdMixerMediationPangleBinary",
-            url: "https://github.com/Nasmedia-Tech/iOS-SSP-Pangle-SPM/releases/download/1.2.6/AdMixerMediationPangle1.2.6.xcframework.zip",
-            checksum: "e64f5bc1bf0fa2825898a8bf66b1d83a10a47fd83ee8c82af8dfa695b6ac5e9d"
+            url: "https://github.com/Nasmedia-Tech/iOS-SSP-Pangle-SPM/releases/download/1.2.7/AdMixerMediationPangle1.2.7.xcframework.zip",
+            checksum: "430d620e17fc6d7a77e3c976029ac36091d734e7fbe631f243a654467fd964d5"
         ),
         .target(
             name: "iOS_SSP_Pangle_SPM",

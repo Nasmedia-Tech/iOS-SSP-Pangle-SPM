@@ -26,8 +26,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AdMixerMediationPangleBinary",
-            url: "https://github.com/Nasmedia-Tech/iOS-SSP-Pangle-SPM/releases/download/1.2.7/AdMixerMediationPangle1.2.7.xcframework.zip",
-            checksum: "430d620e17fc6d7a77e3c976029ac36091d734e7fbe631f243a654467fd964d5"
+            url: "https://github.com/Nasmedia-Tech/iOS-SSP-Pangle-SPM/releases/download/1.2.8/AdMixerMediationPangle1.2.8.xcframework.zip",
+            checksum: "6593c0dac010460755d1a13471938f7651ba2cec767f43970c36605254291718"
         ),
         .target(
             name: "iOS_SSP_Pangle_SPM",

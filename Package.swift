@@ -15,7 +15,7 @@ let package = Package(
         // Pangle SDK
         .package(
             url: "https://github.com/bytedance/AdsGlobalPackage.git",
-            "7.4.1-release.1"..<"8.4.1-release.0"
+            "7.4.1-release.1"..<"8.5.1-release.0"
         ),
         // SSP AdMixerMediation SDK
         .package(
